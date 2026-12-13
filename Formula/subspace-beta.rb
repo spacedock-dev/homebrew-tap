@@ -1,28 +1,28 @@
 class SubspaceBeta < Formula
   desc "Native Subspace Review v1 TUI"
   homepage "https://github.com/spacedock-dev/subspace"
-  version "0.17.0"
+  version "0.18.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/spacedock-dev/subspace/releases/download/v0.17.0/subspace_0.17.0_darwin_arm64.tar.gz"
-      sha256 "934050bb057a4b6b428a59f0862ed9fe592b0352a30489c2978f51eda9d71bd4"
+      url "https://github.com/spacedock-dev/subspace/releases/download/v0.18.0/subspace_0.18.0_darwin_arm64.tar.gz"
+      sha256 "2cdf411f3ed1f3d396ea85ba3e6728d94e158925cef1dfe0c2c2ae9d3ebb21d6"
     end
     on_intel do
-      url "https://github.com/spacedock-dev/subspace/releases/download/v0.17.0/subspace_0.17.0_darwin_amd64.tar.gz"
-      sha256 "cbad28b5fb8226053db511d0b4a311ace7f014994e25bbb34b1e46d05dc17798"
+      url "https://github.com/spacedock-dev/subspace/releases/download/v0.18.0/subspace_0.18.0_darwin_amd64.tar.gz"
+      sha256 "f2a92bad3b92032fbcc09b0b308bd676c7b4d532a0c431cb80aed8c241e407d7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/spacedock-dev/subspace/releases/download/v0.17.0/subspace_0.17.0_linux_arm64.tar.gz"
-      sha256 "0db5db9ff0064cde62d7a2013b80f26d1039bfe1343f2e3b6ee397c7c0067408"
+      url "https://github.com/spacedock-dev/subspace/releases/download/v0.18.0/subspace_0.18.0_linux_arm64.tar.gz"
+      sha256 "9fd29c03e07c254dcd4dc40cd7e96c02d5c12c685e5dde879c483f8aeecff1e6"
     end
     on_intel do
-      url "https://github.com/spacedock-dev/subspace/releases/download/v0.17.0/subspace_0.17.0_linux_amd64.tar.gz"
-      sha256 "46a9001c15bcfcd8c3d6723a3002df275e214bf74fbe8e100e3d91650441a897"
+      url "https://github.com/spacedock-dev/subspace/releases/download/v0.18.0/subspace_0.18.0_linux_amd64.tar.gz"
+      sha256 "ff5c10163fb908486208d54bc82f1356dec366e7cf7888fd15f31026dd97c22f"
     end
   end
 
@@ -35,10 +35,10 @@ class SubspaceBeta < Formula
   end
 
   test do
-    assert_equal "0.17.0", shell_output("#{bin}/subspace-tui --version").strip
-    assert_equal "0.17.0", shell_output("#{bin}/sr --version").strip
-    assert_equal "0.17.0", shell_output("#{bin}/spacedock-review --version").strip
-    assert_equal "0.17.0", shell_output("#{bin}/subspace-relay-client --version").strip
-    assert_equal "0.17.0", shell_output("#{bin}/rr --version").strip
+    assert_equal "0.18.0", shell_output("#{bin}/subspace-tui --version").strip
+    assert_equal "0.18.0", shell_output("#{bin}/sr --version").strip
+    assert_equal "0.18.0", shell_output("#{bin}/spacedock-review --version").strip
+    assert_equal "0.18.0", shell_output("#{bin}/subspace-relay-client --version").strip
+    assert_equal "0.18.0", shell_output("#{bin}/rr --version").strip
   end
 end
