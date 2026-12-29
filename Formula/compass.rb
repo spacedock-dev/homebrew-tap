@@ -1,28 +1,28 @@
 class Compass < Formula
   desc "Agnostic agent cartography and visualization tool"
   homepage "https://github.com/spacedock-dev/compass"
-  version "3.11.1"
+  version "3.12.0"
   license all_of: ["Apache-2.0", "OFL-1.1"]
 
   on_macos do
     on_arm do
-      url "https://github.com/spacedock-dev/compass/releases/download/v3.11.1/compass_3.11.1_darwin_arm64.tar.gz"
-      sha256 "2a43319488fdc5229e24e081885582ccd2765cf9a5494d47d28e3f25cf141969"
+      url "https://github.com/spacedock-dev/compass/releases/download/v3.12.0/compass_3.12.0_darwin_arm64.tar.gz"
+      sha256 "59e99ad9a2d59979320fb6ea4aead1c1560f23c5d8f48c52b60b5c5487fc6f8c"
     end
     on_intel do
-      url "https://github.com/spacedock-dev/compass/releases/download/v3.11.1/compass_3.11.1_darwin_amd64.tar.gz"
-      sha256 "f72cd456b7b64cec6f3c9be55a8d5df9656b2ec4aa970c7156f696dbb9fd5d91"
+      url "https://github.com/spacedock-dev/compass/releases/download/v3.12.0/compass_3.12.0_darwin_amd64.tar.gz"
+      sha256 "83335adc13a063b2a92f2a365c0f49f53e24e6fb5bdd3392b757ce095ef5b749"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/spacedock-dev/compass/releases/download/v3.11.1/compass_3.11.1_linux_arm64.tar.gz"
-      sha256 "09ee27271e6aaae4873f49b9523cfff77e65d4bd247ff9793457cc72023cd366"
+      url "https://github.com/spacedock-dev/compass/releases/download/v3.12.0/compass_3.12.0_linux_arm64.tar.gz"
+      sha256 "34963b68096e034672b3dd8fecf6b6179b78478edb84d30feb3fc2ba9c375a46"
     end
     on_intel do
-      url "https://github.com/spacedock-dev/compass/releases/download/v3.11.1/compass_3.11.1_linux_amd64.tar.gz"
-      sha256 "2c181bf2d394ea88bc8ef9e9c2ef427b68f1569ae82baa74334a66fe11c5eae5"
+      url "https://github.com/spacedock-dev/compass/releases/download/v3.12.0/compass_3.12.0_linux_amd64.tar.gz"
+      sha256 "f1ca5a7d8d0d27e460d622d894bb672cebaecdb9f95f61cafa2d9413c63a1f17"
     end
   end
 
